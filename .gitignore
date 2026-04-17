@@ -1,0 +1,68 @@
+# Huge data/model dirs — kept locally only
+competition/
+checkpoints/
+cache/
+ccd_cache/
+ribonanza2/ribonanzanet2_checkpoint/
+predictions/
+
+# Evaluation outputs (structural files, regeneratable)
+evaluation/converted_pred_pdb/
+evaluation/converted_true_pdb/
+evaluation/pdb_structures/
+evaluation/tmp/
+
+# Third-party binaries (cpp source is kept; rebuild locally)
+TMalign
+usalign/USalign
+usalign/qTMclust
+usalign/se
+matrix_align/matrix_align
+
+# Scratch / temp
+data/
+tmp_target.csv
+one_target*.csv
+one_target*.log
+submission_baseline.csv
+test_sequences.fasta
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary formats
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.pickle
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+kaggle.json

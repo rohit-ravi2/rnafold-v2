@@ -1,0 +1,6 @@
+target_id,sample_name,reason
+9I9W,9I9W_sample_0.cif,missing_true_pdb
+9I9W,9I9W_sample_1.cif,missing_true_pdb
+9I9W,9I9W_sample_2.cif,missing_true_pdb
+9I9W,9I9W_sample_3.cif,missing_true_pdb
+9I9W,9I9W_sample_4.cif,missing_true_pdb

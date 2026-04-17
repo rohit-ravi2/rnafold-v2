@@ -1,0 +1,407 @@
+target_id,sample_name,pred_pdb,true_pdb,TM_score,RMSD,aligned_len,raw_output
+8ZNQ,8ZNQ_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_0.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_1.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_2.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_3.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_4.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_0.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_0_new.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_0_new.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_0_new.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_1.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_1_new.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_1_new.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_1_new.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_2.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_2_new.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_2_new.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_2_new.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_3.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_3_new.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_3_new.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_3_new.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_4.pdb. Chain number 0.
+"
+8ZNQ,8ZNQ_sample_4_new.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_4_new.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/8ZNQ.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/8ZNQ_sample_4_new.pdb. Chain number 0.
+"
+9CFN,9CFN_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9CFN.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_0.pdb. Chain number 0.
+"
+9CFN,9CFN_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9CFN.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_1.pdb. Chain number 0.
+"
+9CFN,9CFN_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9CFN.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_2.pdb. Chain number 0.
+"
+9CFN,9CFN_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9CFN.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_3.pdb. Chain number 0.
+"
+9CFN,9CFN_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9CFN.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9CFN_sample_4.pdb. Chain number 0.
+"
+9E74,9E74_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E74.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_0.pdb. Chain number 0.
+"
+9E74,9E74_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E74.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_1.pdb. Chain number 0.
+"
+9E74,9E74_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E74.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_2.pdb. Chain number 0.
+"
+9E74,9E74_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E74.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_3.pdb. Chain number 0.
+"
+9E74,9E74_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E74.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E74_sample_4.pdb. Chain number 0.
+"
+9E75,9E75_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E75.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_0.pdb. Chain number 0.
+"
+9E75,9E75_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E75.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_1.pdb. Chain number 0.
+"
+9E75,9E75_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E75.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_2.pdb. Chain number 0.
+"
+9E75,9E75_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E75.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_3.pdb. Chain number 0.
+"
+9E75,9E75_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E75.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E75_sample_4.pdb. Chain number 0.
+"
+9E9Q,9E9Q_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E9Q.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_0.pdb. Chain number 0.
+"
+9E9Q,9E9Q_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E9Q.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_1.pdb. Chain number 0.
+"
+9E9Q,9E9Q_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E9Q.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_2.pdb. Chain number 0.
+"
+9E9Q,9E9Q_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E9Q.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_3.pdb. Chain number 0.
+"
+9E9Q,9E9Q_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9E9Q.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9E9Q_sample_4.pdb. Chain number 0.
+"
+9EBP,9EBP_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9EBP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_0.pdb. Chain number 0.
+"
+9EBP,9EBP_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9EBP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_1.pdb. Chain number 0.
+"
+9EBP,9EBP_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9EBP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_2.pdb. Chain number 0.
+"
+9EBP,9EBP_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9EBP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_3.pdb. Chain number 0.
+"
+9EBP,9EBP_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9EBP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9EBP_sample_4.pdb. Chain number 0.
+"
+9G4J,9G4J_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4J.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_0.pdb. Chain number 0.
+"
+9G4J,9G4J_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4J.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_1.pdb. Chain number 0.
+"
+9G4J,9G4J_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4J.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_2.pdb. Chain number 0.
+"
+9G4J,9G4J_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4J.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_3.pdb. Chain number 0.
+"
+9G4J,9G4J_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4J.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4J_sample_4.pdb. Chain number 0.
+"
+9G4P,9G4P_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4P.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_0.pdb. Chain number 0.
+"
+9G4P,9G4P_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4P.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_1.pdb. Chain number 0.
+"
+9G4P,9G4P_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4P.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_2.pdb. Chain number 0.
+"
+9G4P,9G4P_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4P.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_3.pdb. Chain number 0.
+"
+9G4P,9G4P_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4P.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4P_sample_4.pdb. Chain number 0.
+"
+9G4Q,9G4Q_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4Q.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_0.pdb. Chain number 0.
+"
+9G4Q,9G4Q_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4Q.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_1.pdb. Chain number 0.
+"
+9G4Q,9G4Q_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4Q.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_2.pdb. Chain number 0.
+"
+9G4Q,9G4Q_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4Q.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_3.pdb. Chain number 0.
+"
+9G4Q,9G4Q_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4Q.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4Q_sample_4.pdb. Chain number 0.
+"
+9G4R,9G4R_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4R.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_0.pdb. Chain number 0.
+"
+9G4R,9G4R_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4R.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_1.pdb. Chain number 0.
+"
+9G4R,9G4R_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4R.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_2.pdb. Chain number 0.
+"
+9G4R,9G4R_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4R.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_3.pdb. Chain number 0.
+"
+9G4R,9G4R_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9G4R.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9G4R_sample_4.pdb. Chain number 0.
+"
+9HRO,9HRO_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9HRO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_0.pdb. Chain number 0.
+"
+9HRO,9HRO_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9HRO.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_1.pdb. Chain number 0.
+"
+9HRO,9HRO_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9HRO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_2.pdb. Chain number 0.
+"
+9HRO,9HRO_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9HRO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_3.pdb. Chain number 0.
+"
+9HRO,9HRO_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9HRO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9HRO_sample_4.pdb. Chain number 0.
+"
+9IWF,9IWF_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9IWF.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_0.pdb. Chain number 0.
+"
+9IWF,9IWF_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9IWF.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_1.pdb. Chain number 0.
+"
+9IWF,9IWF_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9IWF.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_2.pdb. Chain number 0.
+"
+9IWF,9IWF_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9IWF.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_3.pdb. Chain number 0.
+"
+9IWF,9IWF_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9IWF.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9IWF_sample_4.pdb. Chain number 0.
+"
+9J09,9J09_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9J09.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_0.pdb. Chain number 0.
+"
+9J09,9J09_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9J09.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_1.pdb. Chain number 0.
+"
+9J09,9J09_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9J09.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_2.pdb. Chain number 0.
+"
+9J09,9J09_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9J09.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_3.pdb. Chain number 0.
+"
+9J09,9J09_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9J09.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9J09_sample_4.pdb. Chain number 0.
+"
+9JFO,9JFO_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_0.pdb. Chain number 0.
+"
+9JFO,9JFO_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_1.pdb. Chain number 0.
+"
+9JFO,9JFO_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_2.pdb. Chain number 0.
+"
+9JFO,9JFO_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_3.pdb. Chain number 0.
+"
+9JFO,9JFO_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFO.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFO_sample_4.pdb. Chain number 0.
+"
+9JFS,9JFS_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFS.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_0.pdb. Chain number 0.
+"
+9JFS,9JFS_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFS.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_1.pdb. Chain number 0.
+"
+9JFS,9JFS_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFS.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_2.pdb. Chain number 0.
+"
+9JFS,9JFS_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFS.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_3.pdb. Chain number 0.
+"
+9JFS,9JFS_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JFS.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JFS_sample_4.pdb. Chain number 0.
+"
+9JGM,9JGM_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JGM.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_0.pdb. Chain number 0.
+"
+9JGM,9JGM_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JGM.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_1.pdb. Chain number 0.
+"
+9JGM,9JGM_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JGM.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_2.pdb. Chain number 0.
+"
+9JGM,9JGM_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JGM.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_3.pdb. Chain number 0.
+"
+9JGM,9JGM_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9JGM.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9JGM_sample_4.pdb. Chain number 0.
+"
+9KGG,9KGG_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9KGG.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_0.pdb. Chain number 0.
+"
+9KGG,9KGG_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9KGG.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_1.pdb. Chain number 0.
+"
+9KGG,9KGG_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9KGG.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_2.pdb. Chain number 0.
+"
+9KGG,9KGG_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9KGG.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_3.pdb. Chain number 0.
+"
+9KGG,9KGG_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9KGG.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9KGG_sample_4.pdb. Chain number 0.
+"
+9LJN,9LJN_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9LJN.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_0.pdb. Chain number 0.
+"
+9LJN,9LJN_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9LJN.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_1.pdb. Chain number 0.
+"
+9LJN,9LJN_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9LJN.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_2.pdb. Chain number 0.
+"
+9LJN,9LJN_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9LJN.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_3.pdb. Chain number 0.
+"
+9LJN,9LJN_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9LJN.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9LJN_sample_4.pdb. Chain number 0.
+"
+9OBM,9OBM_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OBM.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_0.pdb. Chain number 0.
+"
+9OBM,9OBM_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OBM.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_1.pdb. Chain number 0.
+"
+9OBM,9OBM_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OBM.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_2.pdb. Chain number 0.
+"
+9OBM,9OBM_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OBM.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_3.pdb. Chain number 0.
+"
+9OBM,9OBM_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OBM.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OBM_sample_4.pdb. Chain number 0.
+"
+9OD4,9OD4_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OD4.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_0.pdb. Chain number 0.
+"
+9OD4,9OD4_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OD4.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_1.pdb. Chain number 0.
+"
+9OD4,9OD4_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OD4.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_2.pdb. Chain number 0.
+"
+9OD4,9OD4_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OD4.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_3.pdb. Chain number 0.
+"
+9OD4,9OD4_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9OD4.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9OD4_sample_4.pdb. Chain number 0.
+"
+9QZJ,9QZJ_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9QZJ.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_0.pdb. Chain number 0.
+"
+9QZJ,9QZJ_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9QZJ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_1.pdb. Chain number 0.
+"
+9QZJ,9QZJ_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9QZJ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_2.pdb. Chain number 0.
+"
+9QZJ,9QZJ_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9QZJ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_3.pdb. Chain number 0.
+"
+9QZJ,9QZJ_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9QZJ.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9QZJ_sample_4.pdb. Chain number 0.
+"
+9RVP,9RVP_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9RVP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_0.pdb. Chain number 0.
+"
+9RVP,9RVP_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9RVP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_1.pdb. Chain number 0.
+"
+9RVP,9RVP_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9RVP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_2.pdb. Chain number 0.
+"
+9RVP,9RVP_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9RVP.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_3.pdb. Chain number 0.
+"
+9RVP,9RVP_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9RVP.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9RVP_sample_4.pdb. Chain number 0.
+"
+9WHV,9WHV_sample_0.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_0.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9WHV.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_0.pdb. Chain number 0.
+"
+9WHV,9WHV_sample_1.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_1.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9WHV.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_1.pdb. Chain number 0.
+"
+9WHV,9WHV_sample_2.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_2.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9WHV.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_2.pdb. Chain number 0.
+"
+9WHV,9WHV_sample_3.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_3.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9WHV.pdb,,,,"Total CPU time is  0.00 seconds
+
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_3.pdb. Chain number 0.
+"
+9WHV,9WHV_sample_4.cif,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_4.pdb,/mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_true_pdb/9WHV.pdb,,,,"
+Warning! Cannot parse file: /mnt/ssd4tb/Desktop/Projects/RNAFold-v2/evaluation/converted_pred_pdb/9WHV_sample_4.pdb. Chain number 0.
+"

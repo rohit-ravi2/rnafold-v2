@@ -1,0 +1,1 @@
+target_id,sample_name,pred_pdb,true_pdb,TM_score,RMSD,aligned_len,raw_output
