@@ -2,6 +2,18 @@
 
 My working notebooks for the Stanford RNA 3D Folding Kaggle competition: predict the 3D coordinates of an RNA molecule from its sequence. The repo has two tracks that share one evaluation stack. The first runs RNAPro, a diffusion-based structure model, with MSAs and RibonanzaNet2 features on the 28 competition test sequences. The second is a template-based folding pipeline that I built from scratch over a bank of 9,564 RNA structures from the PDB.
 
+## Competition standing
+
+- **Final Kaggle rank and score:** not recorded in this repository or in my notes, so I am not stating one.
+- **What I built:** a working local pipeline: RNAPro inference on the competition test sequences (125 samples for 24 targets),
+  a sequence-aligned TM-score scorer against RCSB structures, and a 45-stage template-based folder over 9,564 PDB RNAs.
+- **What worked:** running a 488M-parameter diffusion model inside 8 GB, and making every template stage independently
+  inspectable and switchable.
+- **What didn't:** the first TM-align harness run could not parse the converted predictions (the CSVs record failures, not
+  scores), and the template bank contains sequences identical to my local targets, so its stage benchmarks are not a held-out
+  estimate. I do not claim a competitive score from this repo.
+- **Lesson:** build the leakage-free held-out comparison (drop each target and its homologs from the bank) before benchmarking.
+
 ## What's here
 
 | Notebook | What it does |
